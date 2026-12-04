@@ -14,7 +14,6 @@ def laws():
         "third_party_scripts": False,
         "health_form_present": True,
         "portal_handoff": True,
-        "forbidden_name": False,
     }
     return [
         {

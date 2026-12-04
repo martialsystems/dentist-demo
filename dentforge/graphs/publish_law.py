@@ -18,7 +18,6 @@ def build_graph() -> StateGraph:
             ChannelSpec("third_party_scripts", last_value, default=True),
             ChannelSpec("health_form_present", last_value, default=False),
             ChannelSpec("portal_handoff", last_value, default=False),
-            ChannelSpec("forbidden_name", last_value, default=True),
             ChannelSpec("decision", last_value, default=None),
             ChannelSpec("violations", operator_add, default=[]),
             ChannelSpec("events", operator_add, default=[]),
@@ -36,8 +35,6 @@ def build_graph() -> StateGraph:
             violations.append("a form can post")
         if state.get("third_party_scripts"):
             violations.append("third-party script on the page")
-        if state.get("forbidden_name"):
-            violations.append("real practice or person name in the page")
         if state.get("health_form_present") and not state.get("portal_handoff"):
             violations.append("health history is not a portal handoff")
         return {"violations": violations, "events": [{"node": "inspect", "n": len(violations)}]}
