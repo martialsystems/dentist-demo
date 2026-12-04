@@ -1,0 +1,10 @@
+{
+  "engine": "graphforge",
+  "github": "martialsystems/graphforge",
+  "track": "main",
+  "remote": "origin",
+  "min_version": "0.6.1",
+  "policy": "report_only",
+  "local_candidates": ["~/graphforge"],
+  "note": "Sorrel Bridge Family Dental demo. policy report_only: never auto-pull the engine."
+}

@@ -1,0 +1,431 @@
+{
+ "business": "Sorrel Bridge Family Dental",
+ "closed": true,
+ "tel": "+14635550172",
+ "sub": "Quick answers about this demo office. Nothing you type is sent.",
+ "talkLabel": "Call (463) 555-0172",
+ "greeting": "Hi! I can help with office hours, appointments, insurance and financing, services, and directions. I can't give medical or dental advice. For trouble breathing or serious swelling, call 911.",
+ "notice": "Dental emergency? Call (463) 555-0172. Trouble breathing or serious swelling: call 911. Please don't share symptoms or health details here. This chat gives set answers and nothing you type is sent.",
+ "fallback": "I don't have an answer for that one. The front desk can help at (463) 555-0172. Try asking about hours, appointments, insurance, financing, services, or directions.",
+ "noItem": "I don't see \"{thing}\" listed for the office. Call (463) 555-0172 and the front desk can answer it.",
+ "noItemGeneric": "I don't have that one. Call (463) 555-0172 and the front desk can answer it.",
+ "leadAsk": "The quickest way to set that up is to call the office at (463) 555-0172. You can also use [Request an appointment](appointment.html#request-an-appointment).",
+ "noThanks": "No problem. Ask me anything else about the office.",
+ "stop": [
+  "visit",
+  "visits",
+  "appointment",
+  "appointments",
+  "office",
+  "see",
+  "seen",
+  "exam",
+  "exams",
+  "dental",
+  "dentist"
+ ],
+ "answers": [
+  {
+   "priority": true,
+   "k": [
+    "911",
+    "can't breathe",
+    "cant breathe",
+    "trouble breathing",
+    "hard to breathe",
+    "trouble swallowing",
+    "can't swallow",
+    "cant swallow",
+    "face is swollen",
+    "swollen face",
+    "swelling in my face",
+    "eye swelling",
+    "neck swelling",
+    "jaw broken",
+    "broken jaw",
+    "bleeding won't stop",
+    "bleeding wont stop"
+   ],
+   "a": "If you have trouble breathing or swallowing, or serious swelling in your face or neck, call 911 or go to the nearest emergency room now. Please don't wait for a reply here."
+  },
+  {
+   "priority": true,
+   "k": [
+    "emergency",
+    "knocked out",
+    "knocked-out",
+    "tooth fell out",
+    "tooth came out",
+    "lost a tooth",
+    "swelling",
+    "swollen",
+    "fever",
+    "abscess",
+    "broke a tooth",
+    "broken tooth",
+    "cracked tooth",
+    "chipped",
+    "toothache",
+    "tooth ache"
+   ],
+   "a": "For a knocked-out tooth, or swelling with a fever, call the office now at (463) 555-0172. If you have trouble breathing or swallowing, or serious swelling, call 911 or go to the emergency room. I can't give dental advice here."
+  },
+  {
+   "priority": true,
+   "k": [
+    "symptom",
+    "hurts",
+    "pain",
+    "bleeding gums",
+    "sensitive",
+    "sensitivity",
+    "should i",
+    "is it normal",
+    "diagnos",
+    "infection",
+    "medical advice",
+    "dental advice",
+    "what medicine",
+    "antibiotic",
+    "dose",
+    "dosage",
+    "ibuprofen"
+   ],
+   "a": "I can't give medical or dental advice or talk about symptoms in this chat. Please call (463) 555-0172 so the office can help. If you have trouble breathing or serious swelling, call 911."
+  },
+  {
+   "k": [
+    "hour",
+    "open",
+    "close",
+    "saturday",
+    "sunday",
+    "evening",
+    "weekend",
+    "when",
+    "early"
+   ],
+   "a": "Office hours are Monday and Wednesday 7:30 AM to 4:30 PM, Tuesday and Thursday 9:00 AM to 7:00 PM, Friday 7:30 AM to 1:00 PM, and Saturday 8:00 AM to noon. Closed Sunday.",
+   "n": {
+    "q": "Want to request an appointment?",
+    "y": "Call (463) 555-0172 or use [Request an appointment](appointment.html#request-an-appointment)."
+   }
+  },
+  {
+   "k": [
+    "walk in",
+    "walk-in",
+    "same day",
+    "same-day",
+    "today",
+    "urgent"
+   ],
+   "a": "For anything urgent, call (463) 555-0172 first so the office can hold time the same day. Routine visits are scheduled."
+  },
+  {
+   "k": [
+    "appointment",
+    "book",
+    "schedule",
+    "reschedule",
+    "request",
+    "new patient",
+    "new patients"
+   ],
+   "a": "The office is welcoming new patients of all ages. Call (463) 555-0172 to book, or use [Request an appointment](appointment.html#request-an-appointment)."
+  },
+  {
+   "k": [
+    "paperwork",
+    "history form",
+    "health history",
+    "first visit",
+    "new patient form",
+    "patient form",
+    "intake",
+    "fill out",
+    "fill in",
+    "my info",
+    "my information",
+    "my details",
+    "put in my",
+    "enter my",
+    "register",
+    "registration",
+    "sign up",
+    "form",
+    "forms"
+   ],
+   "a": "The [New patient forms](health-history.html#new-patient-forms) page has two options: fill out the form online, or download the PDF form and fill it on your computer or print it and bring it in. Use whichever is easier. In this demo, nothing you type is sent."
+  },
+  {
+   "k": [
+    "insurance",
+    "ppo",
+    "hmo",
+    "medicaid",
+    "dental plan",
+    "covered",
+    "coverage",
+    "in network",
+    "in-network",
+    "out of network"
+   ],
+   "a": "The office files claims with most dental PPO plans, and coverage varies from plan to plan. The front desk can check your benefits before the visit. Call (463) 555-0172 with your plan. See [Insurance](insurance.html#insurance)."
+  },
+  {
+   "k": [
+    "financing",
+    "finance",
+    "payment plan",
+    "monthly",
+    "membership",
+    "no insurance",
+    "without insurance",
+    "uninsured",
+    "pay over time"
+   ],
+   "a": "Patients without insurance can join the in-office membership plan, and larger treatment can be split into monthly payments through a patient financing company, with approval. See [Financing and membership](insurance.html#financing)."
+  },
+  {
+   "k": [
+    "where",
+    "address",
+    "location",
+    "direction",
+    "directions",
+    "park",
+    "parking",
+    "sorrel bridge"
+   ],
+   "a": "The office is at 240 Millrace Road, Sorrel Bridge, IN 46000, with parking behind the building. This is a fictional practice, so there is no real map. See [Contact](contact.html#contact)."
+  },
+  {
+   "k": [
+    "child",
+    "kid",
+    "kids",
+    "children",
+    "pediatric",
+    "baby",
+    "toddler",
+    "first tooth"
+   ],
+   "a": "Kids are seen from their first tooth or first birthday. See [Kids' dentistry](services.html#kids-dentistry)."
+  },
+  {
+   "k": [
+    "filling",
+    "fillings",
+    "cavity",
+    "cavities",
+    "tooth colored",
+    "tooth-colored"
+   ],
+   "a": "Fillings are tooth-colored. See [Fillings](services.html#fillings)."
+  },
+  {
+   "k": [
+    "crown",
+    "crowns",
+    "bridge",
+    "bridges",
+    "cap"
+   ],
+   "a": "Crowns and bridges are made with a dental lab and fitted over two visits. See [Crowns and bridges](services.html#crowns-and-bridges)."
+  },
+  {
+   "k": [
+    "implant",
+    "implants",
+    "missing tooth",
+    "replace a tooth",
+    "dentures",
+    "denture",
+    "partial"
+   ],
+   "a": "The dentists plan and restore implants, and make dentures and partials. See [Dental implants](services.html#dental-implants)."
+  },
+  {
+   "k": [
+    "whitening",
+    "whiten",
+    "white teeth",
+    "bleach",
+    "bleaching",
+    "stains"
+   ],
+   "a": "Take-home whitening trays and in-office whitening are both offered. See [Teeth whitening](services.html#teeth-whitening)."
+  },
+  {
+   "k": [
+    "aligner",
+    "aligners",
+    "invisalign",
+    "clear braces",
+    "braces",
+    "straighten",
+    "crooked",
+    "retainer",
+    "orthodont"
+   ],
+   "a": "Clear aligners are offered for adults and teens who qualify. Complex cases are referred to an orthodontist. See [Clear aligners](services.html#clear-aligners)."
+  },
+  {
+   "k": [
+    "nervous",
+    "anxious",
+    "anxiety",
+    "scared",
+    "afraid",
+    "fear",
+    "sedation",
+    "laughing gas",
+    "nitrous"
+   ],
+   "a": "Tell the front desk when you book, and the team will go slower, explain each step, and agree on a stop signal. Ask about nitrous oxide at (463) 555-0172."
+  },
+  {
+   "k": [
+    "x-ray",
+    "xray",
+    "x-rays",
+    "xrays",
+    "radiation"
+   ],
+   "a": "X-rays are taken only when the dentist needs them, usually once a year for bitewings. See the [FAQ](faq.html#faq)."
+  },
+  {
+   "k": [
+    "team",
+    "doctor",
+    "dentist",
+    "hygienist",
+    "who",
+    "okafor",
+    "whitlock",
+    "staff"
+   ],
+   "a": "Dr. Nadia Okafor and Dr. Ben Whitlock are the dentists. Carmen Reyes is the hygienist, and Lena Marsh runs the front desk and insurance. See [Our team](team.html#our-team)."
+  },
+  {
+   "k": [
+    "phone",
+    "call",
+    "contact",
+    "number",
+    "email",
+    "fax"
+   ],
+   "a": "Call (463) 555-0172, or email frontdesk@sorrelbridgedental.example. See [Contact](contact.html#contact)."
+  },
+  {
+   "k": [
+    "price",
+    "prices",
+    "cost",
+    "how much"
+   ],
+   "a": "Prices depend on your plan and the treatment, so the front desk can give you a written estimate. Call (463) 555-0172."
+  },
+  {
+   "k": [
+    "faq",
+    "faqs",
+    "common questions",
+    "questions"
+   ],
+   "a": "Answers to common questions are in the [FAQ](faq.html#faq): how often to come in, X-rays, kids, nerves, and insurance."
+  },
+  {
+   "k": [
+    "how often",
+    "every six months",
+    "twice a year",
+    "every year"
+   ],
+   "a": "Many people come in for a cleaning every six months. Some come more often, and the dentist will tell you what fits you."
+  },
+  {
+   "k": [
+    "instagram",
+    "facebook",
+    "social"
+   ],
+   "a": "This demo practice has no social accounts. A live site would link them here."
+  },
+  {
+   "k": [
+    "review",
+    "reviews",
+    "google"
+   ],
+   "a": "The [Reviews](reviews.html#reviews) page has sample reviews written for this demo. They are not from real patients."
+  },
+  {
+   "k": [
+    "hi",
+    "hello",
+    "hey"
+   ],
+   "a": "Hi! I can help with hours, appointments, insurance, financing, services, or directions. For a dental emergency, call (463) 555-0172."
+  },
+  {
+   "k": [
+    "privacy",
+    "hipaa",
+    "notice"
+   ],
+   "a": "See the [Notice of privacy practices](privacy.html#notice-of-privacy-practices)."
+  },
+  {
+   "k": [
+    "thank",
+    "thanks"
+   ],
+   "a": "You're welcome! Call (463) 555-0172 anytime the office is open."
+  }
+ ],
+ "items": [
+  {
+   "k": [
+    "cleaning",
+    "cleanings",
+    "checkup",
+    "check-up",
+    "exam and cleaning",
+    "hygienist"
+   ],
+   "a": "A cleaning and exam includes a cleaning by the hygienist, X-rays when they're due, and a check of your teeth, gums, and bite by the dentist. See [Cleanings and exams](services.html#cleanings-and-exams).",
+   "noPrice": "The cost depends on your insurance. Call (463) 555-0172 and the front desk can check your plan, or ask about the membership plan if you don't have insurance."
+  }
+ ],
+ "siteIndex": "site-index.json",
+ "foundOn": "Yep, \"{word}\" is on the site. Check [{label}]({href}).",
+ "quick": [
+  {
+   "label": "Hours",
+   "q": "hours"
+  },
+  {
+   "label": "Book a visit",
+   "q": "appointment"
+  },
+  {
+   "label": "New patient forms",
+   "q": "new patient form"
+  },
+  {
+   "label": "Insurance",
+   "q": "insurance"
+  },
+  {
+   "label": "Emergency",
+   "q": "emergency"
+  },
+  {
+   "label": "FAQ",
+   "q": "faq"
+  }
+ ]
+}

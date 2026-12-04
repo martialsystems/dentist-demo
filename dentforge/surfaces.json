@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "dentforge",
+  "name": "Sorrel Bridge Family Dental demo",
+  "github": "martialsystems/dentist-demo",
+  "track": "main",
+  "remote": "origin",
+  "site": {
+    "board_url": "https://martialsystems.github.io/dentist-demo/",
+    "data_urls": [],
+    "local_data": ["logs/dentforge_verification.json"],
+    "sha_fields": ["graphforge_sha", "graphforge_version", "all_pass", "generated_at"]
+  },
+  "verify_cmd": ["python3", "dentforge/scripts/sanity_dentforge.py"],
+  "note": "Public demo. No cloud host. The site publishes static files only and does not receive PHI."
+}
