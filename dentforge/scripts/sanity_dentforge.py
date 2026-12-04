@@ -4,6 +4,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import re
@@ -22,7 +23,13 @@ from graphforge import __version__ as engine_version  # noqa: E402
 
 from dentforge.graphs.publish_law import build_graph  # noqa: E402
 
-BANNED = ("mansueto", "wagner", "dramansueto", "samuel")
+# sha256 of lowercase words that must never appear (kept hashed so the names are not published)
+BANNED_SHA256 = frozenset((
+    "a31bec8185e2cfe0fdea11cf04651fe00d5bff323e3b37ac3cbccdb9c14f7f4a",
+    "e96e35a376f8bb39cd7cb24e11f9efbfbe372aba9477a9e90bd094915c71fa9c",
+    "20f9c9d99f2262ad8406f9a8961fcb042a066878fe1008e23de1ad584fbbf20f",
+    "90cc33a41b541af2c1964e3e10a46088cbdedf63031efaa35d588a698c91193f",
+))
 THIRD_PARTY = (
     "googletagmanager",
     "google-analytics",
@@ -60,7 +67,7 @@ def page_state(name: str, html: str) -> dict:
             and "business associate" in low
             and "notice of privacy practices" in low
         ),
-        "forbidden_name": any(token in low for token in BANNED),
+        "forbidden_name": any(hashlib.sha256(w.encode()).hexdigest() in BANNED_SHA256 for w in set(re.findall(r"[a-z]+", low))),
     }
 
 
